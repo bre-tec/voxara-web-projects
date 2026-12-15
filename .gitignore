@@ -1,0 +1,13 @@
+# dependências e saídas locais
+node_modules/
+__pycache__/
+*.pyc
+qa-*.json
+.DS_Store
+Thumbs.db
+# nunca publicar
+.env
+.env.*
+*.key
+*.pem
+*.sqlite*
